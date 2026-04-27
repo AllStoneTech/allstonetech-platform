@@ -72,6 +72,45 @@ evaluating a senior technical partner.
 
 ---
 
+## Client Engagement Methodology
+
+AST runs every client engagement through a structured lifecycle — 
+not because we're rigid, but because ambiguity is expensive and 
+clarity compounds.
+
+### The Artifact Family
+
+**Blue Brief** — Internal intelligence document. Captures everything 
+AST knows about a client, their business, their systems, and their 
+goals. Never client-facing. Updated continuously throughout the engagement.
+
+**Blue Book** — The client-facing document family. Produced in two 
+editions:
+- *Discovery Edition* — findings, observations, and framing after 
+  initial discovery. Sets the foundation for what gets built and why.
+- *Proposal Edition* — scoped engagement plan, deliverables, timeline, 
+  and investment. What we're going to do, how, and what it costs.
+
+**SpecFoundry Brief** — Technical specification document with formal 
+client sign-off. Architecture decisions, constraints, and scope are 
+locked in writing before development begins. No ambiguity at build time.
+
+**Green Book** — Handoff documentation. Everything the client or their 
+next team needs to own, operate, and extend what was built.
+
+**Change Order** — Formal scope change documentation. Any deviation 
+from the approved SpecFoundry Brief is captured, priced, and signed 
+before work begins.
+
+### Why It Matters
+Most consultancy engagements fail at the handoff or the scope boundary — 
+not the build. AST's artifact family exists to prevent both. The client 
+always knows where they are, what was decided, and why. The build team 
+always has a spec to work from. Nothing lives in someone's head or 
+a Slack thread.
+
+---
+
 ## Analytics & Instrumentation
 The platform runs a layered analytics stack designed to answer specific 
 business questions — not just collect data:
@@ -114,5 +153,5 @@ on a rolling basis.
 
 ---
 
-📍 Atlanta Metro, GA | [AllStoneTech.com](https://www.allstonetech.com) 
-| [LinkedIn](https://www.linkedin.com/company/allstonetech/)
+📍 Atlanta Metro, GA &nbsp;|&nbsp; [AllStoneTech.com](https://www.allstonetech.com) 
+&nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/company/allstonetech/)
